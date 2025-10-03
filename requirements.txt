@@ -1,0 +1,13 @@
+# Medical Diagnosis Expert System - Python Dependencies
+# Python Version: 3.8 or higher
+
+# Data Processing and Analysis
+pandas>=1.3.0          # For CSV data loading and manipulation
+numpy>=1.21.0          # For numerical computations and array operations
+
+# Machine Learning
+scikit-learn>=1.0.0    # For neural network (MLPClassifier) and data preprocessing
+
+# Optional: Testing Dependencies (uncomment if running tests)
+# pytest>=7.0.0        # Testing framework
+# pytest-cov>=3.0.0    # Code coverage reporting
